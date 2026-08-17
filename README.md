@@ -1,8 +1,3 @@
-<<<<<<< HEAD
-# raspi
-
-Raspberry Pi 3 B+ platform
-=======
 # Raspberry Pi platform for [Unikraft](https://unikraft.org)
 
 ## History
@@ -95,4 +90,3 @@ arm_64bit=1
 boot_delay=0
 disable_splash=1
 ```
->>>>>>> a8b5b2e (Initial commit)
